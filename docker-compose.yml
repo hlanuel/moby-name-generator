@@ -1,0 +1,8 @@
+services:
+  moby-name-generator:
+    build: .
+    image: moby-name-generator:latest
+    container_name: moby-name-generator
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

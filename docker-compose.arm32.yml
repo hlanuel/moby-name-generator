@@ -1,0 +1,10 @@
+services:
+  moby-name-generator:
+    build:
+      context: .
+      dockerfile: Dockerfile.arm32
+    image: moby-name-generator:arm32
+    container_name: moby-name-generator
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

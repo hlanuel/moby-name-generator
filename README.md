@@ -40,6 +40,18 @@ cargo run                # écoute sur 0.0.0.0:8080 (variable ADDR pour changer)
 cargo test               # tests des listes et de la génération
 ```
 
+## Cible ARM32 (ARMv7)
+
+Pour une cible ARM32 :
+
+```bash
+docker compose -f docker-compose.arm32.yml up -d --build
+```
+
+Puis ouvrir http://localhost:8080
+
+⚠️ Nécessite qemu-user-static (déjà inclus dans Docker Desktop) pour la cross-compilation amd64 → arm32.
+
 ## Notes réseau (environnement avec miroir de registry)
 
 Si `docker compose up --build` échoue sur `failed to resolve source metadata`
